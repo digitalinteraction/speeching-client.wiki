@@ -1,6 +1,3 @@
-Speeching Client
-================
-
 **Speeching is a service which helps those with speech impediments practice speaking at their own pace, receiving feedback from therapists or a cloud of users.**
 
 This repository contains the mobile client, written in C# using Xamarin.
